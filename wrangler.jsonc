@@ -15,6 +15,6 @@
   },
   // 绑定自定义域名（自动创建 DNS 记录和证书）
   "routes": [
-    { "pattern": "uwu.cat", "custom_domain": true }
+    { "pattern": "keygme.com", "custom_domain": true }
   ]
 }
