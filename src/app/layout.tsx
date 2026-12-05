@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Neon signals from the quiet edge of night.",
-  description: "NANYU.XIN — Neon Across Nowhere Yields Unseen . Xeno Ignites Now",
+  title: "KEYGME.COM — Keep Exploring",
+  description: "KEYGME.COM — Keep Exploring Your Galaxy Making Echoes . Creating Our Memories",
 };
 
 export default function RootLayout({
