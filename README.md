@@ -1,15 +1,15 @@
-# UWU.CAT
+# KEYGME.COM
 
 > In a cat’s eyes, all things belong to dreams.
 
-Source of [uwu.cat](https://uwu.cat) — a tiny personal landing page with a real-time **ASCII video background** rendered by a WebGL shader, in the spirit of the old Midjourney homepage.
+Personal adaptation for [keygme.com](https://keygme.com), based on the original [uwu.cat](https://uwu.cat) — a tiny personal landing page with a real-time **ASCII video background** rendered by a WebGL shader, in the spirit of the old Midjourney homepage.
 
 ## Features
 
 - **ASCII video in a fragment shader** — the video is sampled per character cell on the GPU and mapped to a glyph atlas by brightness. The CPU only uploads one video texture per frame.
 - **CRT look** — phosphor glow, RGB fringing, scanlines, aperture mask, rolling band and barrel curvature.
 - **Interaction** — a scrambling lens follows the cursor; every click drops a water ripple (up to 8 at once) that refracts the video.
-- **Intro animation** — the sentence *Uplift With Uniqueness . Cats Always Touch* collapses into its initials **UWU.CAT**, which then fly into the card as the background decodes in.
+- **Intro animation** — the sentence *Keep Exploring Your Galaxy Making Echoes . Creating Our Memories* collapses into its initials **KEYGME.COM**, which then fly into the card as the background decodes in.
 - Easy on the eyes: per-cell temporal smoothing (no glyph flicker), soft scanlines, a calm looping clip.
 - Respects `prefers-reduced-motion`, pauses when the tab is hidden, falls back to a plain video without WebGL.
 
